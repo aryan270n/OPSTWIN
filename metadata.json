@@ -1,0 +1,6 @@
+{
+  "name": "OpsTwin AI 2.0",
+  "description": "Your Autonomous AI Software Engineer — Find Bugs. Fix Code. Verify Everything.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
